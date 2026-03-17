@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testes e Validação</title>
+
+<style>
+
+/* RESET */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body{
+background:black;
+color:white;
+}
+
+/* HEADER */
+header{
+background:#E9A27C;
+color:black;
+text-align:center;
+padding:40px 20px;
+}
+
+header h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:18px;
+}
+
+/* NAVBAR */
+nav{
+background:#000;
+border-bottom:2px solid #E9A27C;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+nav a{
+display:block;
+padding:16px 20px;
+text-decoration:none;
+color:white;
+font-size:16px;
+transition:0.3s;
+}
+
+nav a:hover{
+background:#E9A27C;
+color:black;
+border-radius:4px;
+}
+
+/* MAIN CONTENT */
+main{
+padding:40px;
+max-width:1000px;
+margin:auto;
+}
+
+/* SECTION TITLE */
+h2{
+text-align:center;
+margin-bottom:20px;
+border-bottom:2px solid #E9A27C;
+padding-bottom:10px;
+}
+
+/* TABLE */
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th{
+background:#E9A27C;
+color:black;
+padding:12px;
+}
+
+td{
+border:1px solid #444;
+padding:12px;
+text-align:center;
+}
+
+tr:nth-child(even){
+background:#111;
+}
+
+/* FOOTER */
+footer{
+background:#000;
+border-top:2px solid #E9A27C;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Testes e Validação da Rede</h1>
+<p>Verificação do funcionamento da infraestrutura de rede</p>
+</header>
+
+<nav>
+<a href="index.html">Início</a>
+<a href="levantamento.html">Levantamento</a>
+<a href="topologia.html">Topologia</a>
+<a href="mapa.html">Mapa</a>
+<a href="materiais.html">Materiais</a>
+<a href="orcamento.html">Orçamento</a>
+<a href="boaspraticas.html">Boas Práticas</a>
+<a href="execucao.html">Execução</a>
+<a href="testes.html">Testes</a>
+</nav>
+
+<main>
+
+<h2>Plano de Testes</h2>
+
+<p style="text-align:center;margin-bottom:20px;">
+Após a instalação da rede, são realizados vários testes para garantir que todos os
+dispositivos estão corretamente ligados e que a comunicação na rede funciona
+sem problemas.
+</p>
+
+<table>
+
+<tr>
+<th>Teste</th>
+<th>Como Testar</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>Teste de Continuidade</td>
+<td>Utilizar um testador de cabos RJ45</td>
+<td>Todos os pares de cabos devem funcionar corretamente</td>
+</tr>
+
+<tr>
+<td>Teste de Ligação</td>
+<td>Verificar LEDs da porta no switch</td>
+<td>Luz verde ativa indicando ligação</td>
+</tr>
+
+<tr>
+<td>Ping ao Gateway</td>
+<td>Executar comando ping no computador</td>
+<td>Resposta do gateway sem perda de pacotes</td>
+</tr>
+
+<tr>
+<td>Acesso à Impressora</td>
+<td>Tentar imprimir um documento de teste</td>
+<td>Impressão realizada com sucesso</td>
+</tr>
+
+<tr>
+<td>Ligação ao Access Point</td>
+<td>Conectar um dispositivo via WiFi</td>
+<td>Ligação estável à rede</td>
+</tr>
+
+</table>
+
+</main>
+
+<footer>
+Projeto de RSO/LP | Sumayyia Ijaz | Ano Letivo 2025/2026
+</footer>
+
+</body>
+</html>
+```

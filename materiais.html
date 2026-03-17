@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Materiais - Biblioteca</title>
+<link rel="stylesheet" href="body.css"></head>
+<style>
+     table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(193, 143, 143, 0.08);
+        }
+
+        th {
+            background-color: #ffb38a;
+            color: white;
+            padding: 12px;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ffb38a;
+        }
+
+        tr{
+            background-color: #f5f5f5;color: black;
+        }
+          tr:hover {
+            background-color: #c66f35;color: black;
+        }
+th, td {
+    border: 3px solid #000; 
+    padding: 12px;
+    text-align: left;
+}
+
+</style>
+    
+</head>
+
+<body>
+
+<header>
+    <h1>Lista de Materiais</h1>
+    <p>Infraestrutura de Rede Estruturada</p>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+     <a href="levantamento.html">Levantamento</a>
+    <a href="topologia.html">Topologia</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="materiais.html">Materiais</a> 
+    <a href="orcamento.html">Orçamento</a>
+    <a href="boaspraticas.html">Boas Práticas</a>
+    <a href="execucao.html">Execução</a>
+    <a href="testes.html">Testes</a>
+</nav>
+
+<div class="container">
+
+    <div class="description">
+        <h2> Dimensionamento da Rede</h2>
+        <p>
+            A biblioteca é composta por:
+        </p>
+        <ul>
+            <li>12 computadores fixos (zona de estudo)</li>
+            <li>1 servidor central</li>
+            <li>2 Access Points (cobertura Wi-Fi)</li>
+            <li>Zona pública com dispositivos móveis</li>
+        </ul>
+
+        <p>
+            Total de pontos físicos RJ45: <span class="highlight">15 pontos</span>  
+            (12 PCs + 1 servidor + 2 AP)
+        </p>
+
+        <p>
+            Foi considerada uma reserva técnica de 20%, totalizando:
+            <span class="highlight">18 pontos</span>.
+        </p>
+
+        <p>
+            Comprimento médio estimado por ponto: 25m  
+            Margem adicional de 10%.
+        </p>
+    </div>
+
+    <table>
+        <tr>
+            <th>Material / Equipamento</th>
+            <th>Quantidade</th>
+            <th>Função</th>
+            <th>Observações</th>
+            <th>Metros de Cabo</th>
+        </tr>
+
+        <tr>
+            <td>Servidor</td>
+            <td>1</td>
+            <td>Gestão de utilizadores e ficheiros</td>
+            <td>Instalado em rack</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Switch 24 portas Gigabit</td>
+            <td>1</td>
+            <td>Distribuição de rede</td>
+            <td>Capacidade para expansão futura</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Patch Panel 24 portas Cat6</td>
+            <td>1</td>
+            <td>Organização da cablagem estruturada</td>
+            <td>Compatível com rack 19"</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Router</td>
+            <td>1</td>
+            <td>Ligação à Internet / Gateway</td>
+            <td>IP 192.168.1.1</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Cabo UTP Cat6</td>
+            <td>1 rolo (500m)</td>
+            <td>Ligação dos pontos RJ45</td>
+            <td>18 pontos </td>
+            <td>495m</td>
+        </tr>
+
+        <tr>
+            <td>Tomadas RJ45 Cat6</td>
+            <td>18</td>
+            <td>Pontos de rede parede</td>
+            <td>Inclui reserva técnica</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Access Point</td>
+            <td>2</td>
+            <td>Cobertura Wi-Fi zona pública</td>
+            <td>Instalação no teto falso</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Rack Mural 19"</td>
+            <td>1</td>
+            <td>Alojamento dos equipamentos</td>
+            <td>Com ventilação</td>
+            <td>-</td>
+        </tr>
+
+        <tr>
+            <td>Organizadores de Cabos</td>
+            <td>2</td>
+            <td>Gestão interna no rack</td>
+            <td>Horizontal</td>
+            <td>-</td>
+        </tr>
+
+    </table>
+
+
+</div>
+
+<footer>
+    Projeto de RSO/LP | Sumayyia Ijaz | Ano Letivo 2025/2026
+</footer>
+
+</body>
+</html>

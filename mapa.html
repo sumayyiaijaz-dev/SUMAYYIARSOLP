@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Mapa de Pontos de Rede</title>
+    <link rel="stylesheet" href="body.css">
+    <style>
+        body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #ffb38a;
+}
+h2{
+    font-size: 50px;
+}
+table {
+    width: 85%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: #ffb38a;
+    color: rgb(0, 0, 0);
+    padding: 14px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    color: black;
+}
+table tr:hover {
+    background-color: #ffb38a;
+    transition: 0.3s;
+}
+
+
+    </style>
+</head>
+<body>
+<header>
+    <h1>Mapa de Pontos de Rede</h1><br><br>
+    <nav><a href="index.html">Início</a>
+    <a href="levantamento.html">Levantamento</a>
+    <a href="topologia.html">Topologia</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="materiais.html">Materiais</a>
+    <a href="orcamento.html">Orçamento</a>
+    <a href="boaspraticas.html">Boas Práticas</a>
+    <a href="execucao.html">Execução</a>
+    <a href="testes.html">Testes</a></nav>
+</header>
+
+<section>
+    <h2>Tabela de Pontos</h2>
+
+   <table>
+     <tr>
+            <th>Ponto</th>
+            <th>Local</th>
+            <th>Tomada</th>
+            <th>Patch Panel</th>
+            <th>Porta Switch</th>
+        </tr>
+
+        <tr><td>P01</td><td>PC 1</td><td>T01</td><td>PP01</td><td>Gi0/1</td></tr>
+        <tr><td>P02</td><td>PC 2</td><td>T02</td><td>PP02</td><td>Gi0/2</td></tr>
+        <tr><td>P03</td><td>PC 3</td><td>T03</td><td>PP03</td><td>Gi0/3</td></tr>
+        <tr><td>P04</td><td>PC 4</td><td>T04</td><td>PP04</td><td>Gi0/4</td></tr>
+        <tr><td>P05</td><td>PC 5</td><td>T05</td><td>PP05</td><td>Gi0/5</td></tr>
+        <tr><td>P06</td><td>PC 6</td><td>T06</td><td>PP06</td><td>Gi0/6</td></tr>
+        <tr><td>P07</td><td>PC 7</td><td>T07</td><td>PP07</td><td>Gi0/7</td></tr>
+        <tr><td>P08</td><td>PC 8</td><td>T08</td><td>PP08</td><td>Gi0/8</td></tr>
+        <tr><td>P09</td><td>PC 9</td><td>T09</td><td>PP09</td><td>Gi0/9</td></tr>
+        <tr><td>P10</td><td>PC 10</td><td>T10</td><td>PP10</td><td>Gi0/10</td></tr>
+        <tr><td>P11</td><td>PC 11</td><td>T11</td><td>PP11</td><td>Gi0/11</td></tr>
+        <tr><td>P12</td><td>PC 12</td><td>T12</td><td>PP12</td><td>Gi0/12</td></tr>
+    </table>
+</section>
+<section>
+    <h3>Servidor</h3>
+
+    <table>
+        <tr>
+            <th>Ponto</th>
+            <th>Local</th>
+            <th>Tomada</th>
+            <th>Patch Panel</th>
+            <th>Porta Switch</th>
+        </tr>
+
+        <tr>
+            <td>P13</td>
+            <td>Servidor</td>
+            <td>T13</td>
+            <td>PP13</td>
+            <td>Gi0/13</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h3>Access Points (Zona Pública Wi-Fi)</h3>
+
+    <table>
+        <tr>
+            <th>Ponto</th>
+            <th>Local</th>
+            <th>Tomada</th>
+            <th>Patch Panel</th>
+            <th>Porta Switch</th>
+        </tr>
+
+        <tr><td>P14</td><td>Access Point 1</td><td>T14</td><td>PP14</td><td>Gi0/14</td></tr>
+        <tr><td>P15</td><td>Access Point 2</td><td>T15</td><td>PP15</td><td>Gi0/15</td></tr>
+    </table>
+</section>
+<section>
+    <h3>Pontos de Reserva</h3>
+
+    <table>
+        <tr>
+            <th>Ponto</th>
+            <th>Local</th>
+            <th>Tomada</th>
+            <th>Patch Panel</th>
+            <th>Porta Switch</th>
+        </tr>
+
+        <tr><td>P16</td><td>Reserva</td><td>T16</td><td>PP16</td><td>Gi0/16</td></tr>
+        <tr><td>P17</td><td>Reserva</td><td>T17</td><td>PP17</td><td>Gi0/17</td></tr>
+    </table>
+</section>
+
+<footer>
+Projeto de RSO/LP | Sumayyia Ijaz | Ano Letivo 2025/2026
+</footer>
+
+</body>
+</html>

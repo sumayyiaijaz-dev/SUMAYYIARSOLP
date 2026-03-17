@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Topologia - Biblioteca</title>
+ <link rel="stylesheet" href="body.css"></head>
+ <style>
+     h2{
+        color:#ffb38a;
+    }
+ </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Topologia de Rede - Biblioteca</h1>
+    <p>Implementação em Estrela com Switch Central</p>
+</header>
+
+<nav><a href="index.html">Início</a>
+    <a href="levantamento.html">Levantamento</a>
+    <a href="topologia.html">Topologia</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="materiais.html">Materiais</a>
+    <a href="orcamento.html">Orçamento</a>
+    <a href="boaspraticas.html">Boas Práticas</a>
+    <a href="execucao.html">Execução</a>
+    <a href="testes.html">Testes</a></nav>
+
+<section id="topologia">
+    <h2> Topologia Escolhida</h2>
+
+    <p>
+        Foi implementada uma <strong>topologia em estrela</strong>, onde todos os dispositivos
+        da biblioteca estão ligados a um switch central instalado no rack técnico.
+    </p>
+
+    <ol>
+        <li>Maior fiabilidade</li>
+        <li>Facilidade de manutenção</li>
+        <li>Isolamento de falhas</li>
+        <li>Escalabilidade futura</li>
+    </ol>
+
+    <p>
+        Total de dispositivos ligados:
+    </p>
+
+    <ol>
+        <li>12 PCs (zona de estudo)</li>
+        <li>1 Servidor</li>
+        <li>2 Access Points</li>
+    </ol>
+
+</section>
+
+<section id="diagrama">
+    <h2> Diagrama Simplificado da Rede</h2>
+
+    <div class="diagram">
+
+        <div class="node core">Router (Gateway)</div><br>
+        <div class="node core">Switch 24 Portas</div><br>
+        <div class="node box">Servidor</div>
+        <div class="node box">12 PCs</div>
+        <div class="node box">AP 1</div>
+        <div class="node box">AP 2</div>
+
+    </div>
+
+    <p style="text-align:center; margin-top:20px;">
+    <img src=""alt ="packet tracer diagram">
+    </p>
+
+</section>
+
+<section id="enderecamento">
+    <h2>Endereçamento IP</h2>
+
+    <ul>
+        <li>Rede: 192.168.1.0 /24</li>
+        <li>Gateway (Router): 192.168.1.1</li>
+        <li>Servidor: 192.168.1.10</li>
+        <li>AP1: 192.168.1.20</li>
+        <li>AP2: 192.168.1.21</li>
+        <li>PCs: DHCP automático (192.168.1.100 - 192.168.1.150)</li>
+    </ul>
+
+</section>
+
+<section id="simulacao">
+    <h2>Simulação no Packet Tracer</h2>
+
+    <p>Foram realizados os seguintes testes:</p>
+
+    <ul>
+        <li>Ping entre PCs</li>
+        <li>Ping ao Gateway</li>
+        <li>Ping ao Servidor</li>
+        <li>Ligação Wi-Fi aos Access Points</li>
+    </ul>
+
+</section>
+
+<footer>
+Projeto de RSO/LP | Sumayyia Ijaz | Ano Letivo 2025/2026
+</footer>
+
+</body>
+</html>

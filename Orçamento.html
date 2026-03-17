@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orçamento</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 40px;
+        }
+
+        .orcamento-container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #e89b6a;
+            padding-bottom: 15px;
+        }
+
+        .header h1 {
+            margin: 0;
+            color: #333;
+        }
+
+        .company-info {
+            text-align: right;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .client-info {
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+
+        .client-info h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background-color: #e89b6a;
+            color: #fff;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .total-section {
+            margin-top: 20px;
+            text-align: right;
+        }
+
+        .total-section h2 {
+            color: #333;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #555;
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+        }
+
+        .btn-print {
+            margin-top: 30px;
+            background-color: #000;
+            color: #fff;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn-print:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+
+<div class="orcamento-container">
+
+    <div class="header">
+        <h1>ORÇAMENTO</h1>
+        <div class="company-info">
+            <strong>Nome da Empresa</strong><br>
+            NIF: 123456789<br>
+            Email: email@email.com<br>
+            Telefone: 123333333333
+        </div>
+    </div>
+
+    <div class="client-info">
+        <h3>Cliente</h3>
+        Nome do Cliente<br>
+        Endereço do Cliente<br>
+        Email do Cliente<br>
+        Data: 24/02/2026
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Descrição</th>
+                <th>Quantidade</th>
+                <th>Preço Unitário (€)</th>
+                <th>Total (€)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Instalação de Rede Estruturada</td>
+                <td>1</td>
+                <td>500</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>Switch 24 Portas Gigabit</td>
+                <td>1</td>
+                <td>150</td>
+                <td>150</td>
+            </tr>
+            <tr>
+                <td>Access Point</td>
+                <td>2</td>
+                <td>80</td>
+                <td>160</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="total-section">
+        <h2>Total: €810</h2>
+    </div>
+
+    <div class="footer">
+        <p><strong>Validade do Orçamento:</strong> 30 dias</p>
+        <p>Obrigado pela preferência.</p>
+    </div>
+   <button class="btn-confirm">Confirmar Orçamento</button>
+</div>
+
+</body>
+</html>

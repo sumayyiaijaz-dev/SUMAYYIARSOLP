@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Levantamento do Espaço e Requisitos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #0c0c0c; 
+    color: white; 
+}
+
+
+header {
+    background-color: #ffb38a; 
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+    color: black;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #222;
+}
+
+/* NAVBAR */
+nav {
+    background-color: #000000;
+    padding: 12px;
+    text-align: center;
+    border-bottom: 2px solid #ffb38a;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    padding: 6px 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffb38a;
+}
+
+
+nav a.active {
+    background-color: #ffb38a;
+    color: black;
+    border-radius: 5px;
+}
+
+
+.container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+
+.card {
+    background: #1a1a1a;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    border-left: 4px solid #ffb38a;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h2 {
+    color: #ffb38a;
+    margin-top: 0;
+}
+
+
+ul li {
+    margin-bottom: 8px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffb38a;
+    color: black;
+    margin-top: 40px;
+}
+
+</style> 
+<body>
+
+<header>
+    <h1>Levantamento do Espaço e Requisitos</h1>
+    <p>Projeto de Instalação e Implementação de Rede Estruturada</p>
+</header>
+
+<nav>
+    <a href="index.html">Início</a>
+     <a href="levantamento.html">Levantamento</a>
+    <a href="topologia.html">Topologia</a>
+    <a href="mapa.html">Mapa</a>
+    <a href="materiais.html">Materiais</a>
+    <a href="orcamento.html">Orçamento</a>
+    <a href="boaspraticas.html">Boas Práticas</a>
+    <a href="execucao.html">Execução</a>
+    <a href="testes.html">Testes</a>
+
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>1. Tipo de Espaço</h2>
+        <p>O espaço em análise corresponde a:</p>
+        <ul>
+            <li>Biblioteca (sala única + zona pública)</li>
+            <li>Pavilhão administrativo (sala técnica + escritórios)</li>
+            <li>Pequena empresa (2 departamentos em salas distintas)</li>
+        </ul>
+
+    </div>
+
+    <div class="card">
+        <h2>2. Número de Pontos de Rede</h2>
+        <ul>
+            <li>Postos de trabalho (PCs)</li>
+            <li>Impressoras de rede</li>
+            <li>Access Points (AP)</li>
+            <li>Reserva técnica (mínimo 20%)</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>3. Local Técnico</h2>
+        <p>Será instalado um <strong>rack técnico </strong>, contendo:</p>
+        <ul>
+            <li>Servidor</li>
+            <li>Switch principal</li>
+            <li>Patch Panel</li>
+            <li>Router</li>
+            <li>Organizadores de cabos</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>4. Restrições Técnicas</h2>
+        <ul>
+            <li>Separação física entre cabos de energia e dados</li>
+            <li>Utilização de calhas técnicas</li>
+            <li>Respeito pelo limite de 90m por enlace horizontal</li>
+            <li>Proteção física e segurança do rack</li>
+        </ul>
+    </div>
+
+
+</div>
+
+<footer>
+    Projeto RSO/LP | Sumayyia Ijaz | Ano Letivo 2025/2026
+</footer>
+
+</body>
+</html>
